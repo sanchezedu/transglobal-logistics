@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0a1628;
+  --color-yellow: #ffc107;
+  --color-orange: #ff6b35;
+}
+
+:root {
+  --navy: #0a1628;
+  --yellow: #ffc107;
+  --orange: #ff6b35;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--navy);
+  color: white;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', sans-serif;
+}
